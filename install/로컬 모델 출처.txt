@@ -1,0 +1,18 @@
+한눈 1.1에서 추가로 사용하는 구성 요소
+
+정밀 번역 가중치
+https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/tree/3885219b6810b007914f3a7950a8d1b469d598a5
+Qwen3.5-9B-Q4_K_M.gguf
+5,680,522,464 bytes
+SHA-256 03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8
+
+로컬 실행 파일
+https://github.com/ggml-org/llama.cpp/releases/tag/b13363
+llama-b13363-bin-win-cuda-12.4-x64.zip
+SHA-256 87e4ea5854f3998c5ce10cee83dc088cb72a170395615e7163895d64eb48c3e8
+cudart-llama-bin-win-cuda-12.4-x64.zip
+SHA-256 8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6
+
+세로쓰기 보조 감지
+기존 말풍 스튜디오에서 사용하던 comic-text-detector.onnx 파일 사본을 models/detect 아래에서 사용합니다.
+말풍 스튜디오의 개인 설정과 작업 파일, API 키는 필요하지 않습니다.

@@ -1,0 +1,18 @@
+Japanese proper-name reading data for ScreenDot
+
+credits.tsv contains family and company name readings derived from JMnedict, copyright James William Breen and EDRDG. CC BY-SA 4.0 as below. The build filters on entity type, length and script, groups variant readings and omits definitions. The application uses only unique readings in credit lines.
+
+people.tsv contains a modified subset of JMnedict. Copyright James William Breen and the Electronic Dictionary Research and Development Group (EDRDG). The file is provided under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . See CC-BY-SA-4.0.txt, licence.html and enamdict_doc.html here.
+Source documentation https://www.edrdg.org/enamdict/enamdict_doc.html
+Source licence https://www.edrdg.org/edrdg/licence.html
+JSON conversion by scriptin, https://github.com/scriptin/jmdict-simplified/releases
+The exact source URL and SHA-256 are in people.tsv. EDRDG does not endorse this application.
+
+Modifications. The build retains full personal names with a single kana reading, filters forms by script and length, and inserts a space at surname boundaries supported by dictionary readings where possible. No translation glosses are included.
+Regular updates. Run the following command from the ScreenLens directory each month and before packaging. It replaces the dictionary only after a new download passes validation.
+.\runtime\python.exe -B -X utf8 qa_style\names27.py --refresh
+
+short.tsv is an additional modified subset of JMnedict containing short given names and readings. nouns.tsv is a modified JMdict subset with noun forms and short English glosses for local disambiguation. Both derived files are copyright James William Breen and EDRDG, distributed under CC BY-SA 4.0 as above. See each file header for exact upstream release and SHA-256.
+https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+Refresh both dictionary sources monthly and before packaging. In addition to the names command above run
+.\runtime\python.exe -B -X utf8 qa_style\gloss27.py --refresh

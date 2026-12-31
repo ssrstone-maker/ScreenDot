@@ -1,0 +1,199 @@
+{
+ "lib/rapidocr/models/ch_PP-OCRv4_det_infer.onnx": [
+  4745517
+ ],
+ "lib/rapidocr/models/ch_PP-OCRv4_rec_infer.onnx": [
+  10857958
+ ],
+ "lib/rapidocr/models/en_PP-OCRv4_rec_infer.onnx": [
+  7653044
+ ],
+ "lib/rapidocr/models/japan_PP-OCRv4_rec_infer.onnx": [
+  9753335
+ ],
+ "models/ocr/ppv5-det.onnx": [
+  4819576
+ ],
+ "models/ocr/ppv5-server.onnx": [
+  84577022
+ ],
+ "models/ocr/encoder_model_quantized.onnx": [
+  86967805
+ ],
+ "models/ocr/decoder_model_quantized.onnx": [
+  29627936
+ ],
+ "models/ocr/vocab.txt": [
+  24072
+ ],
+ "models/detect/comic-text-detector.onnx": [
+  94669756
+ ],
+ "models/mt/model.bin": [
+  622595991
+ ],
+ "models/mt/config.json": [
+  159
+ ],
+ "models/mt/sentencepiece.bpe.model": [
+  4852054
+ ],
+ "models/mt/shared_vocabulary.txt": [
+  2568098
+ ],
+ "models/context/Qwen3.5-9B-Q4_K_M.gguf": [
+  5680522464
+ ],
+ "models/context/mmproj-F16.gguf": [
+  918166080
+ ],
+ "install/downloads/server.zip": [
+  389543414,
+  {
+   "ggml-cuda.dll": [
+    796269056,
+    "4def165f42011ad384e1e34b985ee0d288bd7ca31be88acc202908343b050517"
+   ],
+   "ggml-cpu-skylakex.dll": [
+    1773056,
+    "8de841a672ce9e28bb8cccab641b9abd287e8235332182394426099317ed769b"
+   ],
+   "ggml-cpu-piledriver.dll": [
+    1413120,
+    "1e2aad516957bcea0b153e11feeea23ea307dca5b0c225bfdb5bbcd61d4d02db"
+   ],
+   "ggml-base.dll": [
+    889344,
+    "a517a09c145cd7c72a60417220ecd9269e8314a116e5eacf35ad300c58c5ab0e"
+   ],
+   "llama-bench-impl.dll": [
+    408576,
+    "b0b0697d955ffe310976b8223589ae369a106da51a88a096c55405ef5fc5e15c"
+   ],
+   "llama-batched-bench-impl.dll": [
+    62976,
+    "d6ea2f5fa15bc194602d89dc18c47c562aeed1293a5aeb829be7224fddd2bd93"
+   ],
+   "ggml-cpu-alderlake.dll": [
+    1544192,
+    "938b51e984a0cfe690a5ae405b70c6e2b3d8780a6499a97e25c34111cb72c27d"
+   ],
+   "libomp.dll": [
+    856064,
+    "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+   ],
+   "ggml-cpu-haswell.dll": [
+    1551872,
+    "11a9aa29d83352112f797d658de05da51c6c397d35b470a7af608d6775cb72b6"
+   ],
+   "llama-common.dll": [
+    8876032,
+    "cb61d282386b381ddeee218eecaec0496961d4292bf1c49f2bdaba04d343b709"
+   ],
+   "llama-completion-impl.dll": [
+    142848,
+    "8095228e16e0ea3b3d42bede51ae3b44d563f911d0394ed66552fa3815b40b91"
+   ],
+   "ggml-cpu-ivybridge.dll": [
+    1418240,
+    "357bd25ff140f0fb16e926dc2f61c51a82b09bf03babcaa48bb29d00ffc82a70"
+   ],
+   "ggml-cpu-cooperlake.dll": [
+    1760256,
+    "7cf02a7f9162b39613aa60fc15e77ff2c899da36cfc3ed62d5ee25cf5172e659"
+   ],
+   "ggml-cpu-zen4.dll": [
+    1769472,
+    "65c20ece0a13bd33fc50aa57b6b77e6061bcf1da25e040740a50c72f38f5ba92"
+   ],
+   "ggml-cpu-sse42.dll": [
+    1012736,
+    "11c4016aa6fa202a36113ed4b428cde671e12444383673cffc5ff6a54b13e936"
+   ],
+   "mtmd.dll": [
+    3492352,
+    "40ca8db9b9eb18bfbce53251bf0f40cb71844e7aab09ec5e6e6d63e582111dd2"
+   ],
+   "ggml-cpu-cannonlake.dll": [
+    1781760,
+    "e0fee5bc7423a33b006e2b4f11ec743a48e5cf77bce115bc5b279f425ea287aa"
+   ],
+   "ggml-cpu-cascadelake.dll": [
+    1751552,
+    "e726aea815d43319ff1ac2ea904ef78f2b9627f68dc5f8c930ee84ad239a9779"
+   ],
+   "llama-server-impl.dll": [
+    10364416,
+    "722f39d15afd27602b77daaca1fa1cc6caf2537a60c198fd37f9af2d46888d34"
+   ],
+   "llama-quantize-impl.dll": [
+    167424,
+    "c81e5ddc125b9e88eefe7a7dd923cff7d65ee8c847e8131258a4aefd0403a101"
+   ],
+   "ggml-cpu-x64.dll": [
+    1000448,
+    "8d686935f7a6b3cc5359f5aec051e102af8d09894f4c31c3af511509cc4b3650"
+   ],
+   "ggml-rpc.dll": [
+    253952,
+    "37450c332043b6303c90f5af281c34139bd2a30012eb9cb9f0026d56e0debf64"
+   ],
+   "llama-perplexity-impl.dll": [
+    199168,
+    "1ba6c8d280175fbf3a21ea6411179908c01ba2b3ac4ff7b48c48f0bdab931bce"
+   ],
+   "ggml-cpu-sapphirerapids.dll": [
+    2038784,
+    "bce29a2aca6d16d6b7f4a3d0f41f1e2c416f4f0f1daef3cb1b5d2755773e77cc"
+   ],
+   "ggml.dll": [
+    78848,
+    "fe4b9b7f1cd9ee8c5215f03ef569abcdd1fdfcb2e6f1ab2a441d1866502909fa"
+   ],
+   "ggml-cpu-icelake.dll": [
+    1760256,
+    "a04d809fa747b84f6c1ad335da3196923e0f5fbaa69f4dae3223dc75f869a627"
+   ],
+   "ggml-cpu-sandybridge.dll": [
+    1390080,
+    "79330b3119d58dfaf40fa17472e00e2fe5b103efa67743a7dd631294ee89e69f"
+   ],
+   "llama-fit-params-impl.dll": [
+    48640,
+    "cf209ae6cb3452eb0de0df02ffac2d39ac4ea99bc69998efb6399a86bd81bbb7"
+   ],
+   "llama-server.exe": [
+    10240,
+    "8fcea36ad25043f004039ccd3ab3aa0188fdd79e0511deee1a483b23c6504475"
+   ],
+   "llama-cli-impl.dll": [
+    3448320,
+    "8375ce34d78135900af3e8c062067b8f81cb4e6a7f8f5685323857b5685e7d50"
+   ],
+   "llama.dll": [
+    4456960,
+    "f78d06890fee605e68fb995b6b631f598266f6dcc2a030b036911e5b905ba346"
+   ]
+  }
+ ],
+ "install/downloads/cuda.zip": [
+  391443627,
+  {
+   "cublas64_12.dll": [
+    100033536,
+    "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c"
+   ],
+   "cublasLt64_12.dll": [
+    473551360,
+    "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f"
+   ],
+   "cudart64_12.dll": [
+    553984,
+    "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc"
+   ]
+  }
+ ],
+ "models/restore/lama.onnx": [
+  208044816
+ ]
+}

@@ -1,0 +1,11 @@
+# Primary packages from the Windows Python 3.12 development environment.
+# See INSTALL.md for mode-specific models and runtime files.
+PySide6-Essentials==6.8.3
+shiboken6==6.8.3
+# Reader uses RapidOCR ONNX files directly. See install/setup_models.py.
+ctranslate2==4.6.3
+numpy==2.2.6
+onnxruntime-directml==1.23.0
+opencv-python-headless==4.12.0.88
+Pillow==13.0.0
+sentencepiece==0.2.1
